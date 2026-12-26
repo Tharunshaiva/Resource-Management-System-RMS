@@ -26,3 +26,6 @@
 # OS generated files
 .DS_Store
 Thumbs.db
+
+# Runtime error log
+ErrorLog.txt
